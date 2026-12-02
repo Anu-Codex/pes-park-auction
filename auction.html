@@ -1798,8 +1798,9 @@ function renderTeams(teams) {
             ${user && user.role === 'captain' ? `
             <div class="mt-12 w-full max-w-2xl">
                 <div class="grid grid-cols-3 gap-6 mb-6">
-                    <button onclick="bid(50)" class="bg-cyan-400 text-black p-6 rounded-3xl font-black text-xl ${isHighest || hasSkipped ? 'opacity-20 grayscale' : ''}" ${isHighest || hasSkipped ? 'disabled' : ''}>+50M</button>
-                    <button onclick="bid(100)" class="bg-cyan-400 text-black p-6 rounded-3xl font-black text-xl ${isHighest || hasSkipped ? 'opacity-20 grayscale' : ''}" ${isHighest || hasSkipped ? 'disabled' : ''}>+100M</button>
+                <button onclick="bid(1)" class="bg-cyan-400 text-black p-6 rounded-3xl font-black text-xl ${isHighest || hasSkipped ? 'opacity-20 grayscale' : ''}" ${isHighest || hasSkipped ? 'disabled' : ''}>+1M</button>
+                    <button onclick="bid(5)" class="bg-cyan-400 text-black p-6 rounded-3xl font-black text-xl ${isHighest || hasSkipped ? 'opacity-20 grayscale' : ''}" ${isHighest || hasSkipped ? 'disabled' : ''}>+5M</button>
+                    <button onclick="bid(10)" class="bg-cyan-400 text-black p-6 rounded-3xl font-black text-xl ${isHighest || hasSkipped ? 'opacity-20 grayscale' : ''}" ${isHighest || hasSkipped ? 'disabled' : ''}>+10M</button>
                 </div>
                 <button onclick="skip()" class="w-full bg-red-600/10 text-red-500 border-2 border-red-600/30 py-4 rounded-3xl font-black uppercase tracking-[0.3em] ${hasSkipped ? 'hidden' : ''}">SKIP ROUND</button>
             </div>` : ''}
